@@ -1,0 +1,14 @@
+σ358 A B C D E F
+σ374 T3 T7 T9
+σ332 log.txt README main.py config.yaml data.bin
+σ345 /src /dst tests/
+σ390 X
+σ387 Иван
+σ273 parse
+σ286 utils
+σ185 db1
+σ329 "Frankfurt am Main"
+σ156 Q1 Q2
+σ316 "#42"
+σ299 main
+σ303 users

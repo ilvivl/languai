@@ -1,0 +1,7 @@
+A: valid 59/60; ==ref(M) 34/40; canon 1167 tok = 0.73×ENp, 0.55×JSON; as written 1179 tok = 0.74×ENp, 0.56×JSON
+B: valid 59/60; ==ref(M) 37/40; canon 1181 tok = 0.74×ENp, 0.56×JSON; as written 1196 tok = 0.75×ENp, 0.56×JSON
+C: valid 58/60; ==ref(M) 36/40; canon 1167 tok = 0.74×ENp, 0.56×JSON; as written 1178 tok = 0.75×ENp, 0.57×JSON
+A==B: 49/60 (82%)
+A==C: 48/60 (80%)
+B==C: 53/60 (88%)
+all equal (ТЕКСТ): 47/60; differ: M03 M10 M16 M19 M24 M26 H01 H11 H12 H15 H16 H17 H20

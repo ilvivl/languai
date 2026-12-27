@@ -1,0 +1,22 @@
+## theta
+encA: 40/40 lines, valid 40/40, = reference 36/40, raw tokens 683 (ref 688)
+encB: 40/40 lines, valid 40/40, = reference 36/40, raw tokens 689 (ref 688)
+A==B after canon: 38/40 (both valid: 40); differ: M21 M35 
+
+## zhurnal
+encA: 40/40 lines, valid 40/40, = reference 26/40, raw tokens 793 (ref 764)
+encB: 40/40 lines, valid 40/40, = reference 25/40, raw tokens 783 (ref 764)
+A==B after canon: 29/40 (both valid: 40); differ: M10 M15 M17 M18 M23 M24 M25 M34 M35 M37 M40 
+
+## faset
+encA: 40/40 lines, valid 40/40, = reference 27/40, raw tokens 600 (ref 591)
+encB: 40/40 lines, valid 40/40, = reference 27/40, raw tokens 617 (ref 591)
+A==B after canon: 34/40 (both valid: 40); differ: M18 M19 M25 M26 M35 M36 
+
+## signatura
+encA: 40/40 lines, valid 39/40, = reference 32/40, raw tokens 621 (ref 621)
+encB: 40/40 lines, valid 39/40, = reference 28/40, raw tokens 619 (ref 621)
+A==B after canon: 33/40 (both valid: 38); differ: M03 M09 M21 M27 M39
+  A M01: LangError: сорт ыд недопустим в операции ъ (нужен класс data)
+  B M32: LangError: неожиданное '2' в начале клаузы 
+
